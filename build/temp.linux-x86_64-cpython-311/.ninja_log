@@ -1,0 +1,10 @@
+# ninja log v7
+1	27878	1781490808028332132	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/binding.o	883dd829694251fc
+21	47477	1781491071336255112	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/rms_norm_kernel.o	264086bf7b7b8409
+34	45075	1781491444624138963	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/rms_norm_kernel.o	264086bf7b7b8409
+24	49479	1781491665644071004	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/rms_norm_kernel.o	264086bf7b7b8409
+19	35054	1781817031140499503	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/rms_norm_kernel.o	264086bf7b7b8409
+21	37728	1781817189476450220	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/rms_norm_kernel.o	264086bf7b7b8409
+63	40229	1781818656728001044	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/rms_norm_kernel.o	264086bf7b7b8409
+101	37940	1781819683443685638	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/rms_norm_kernel.o	264086bf7b7b8409
+27	38590	1781825144163790641	/home/tushar/cuda_projects/fused_rmsnorm/build/temp.linux-x86_64-cpython-311/rms_norm_kernel.o	264086bf7b7b8409
