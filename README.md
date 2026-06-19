@@ -49,7 +49,7 @@ The custom kernel beats PyTorch's unfused reference and is within 18% of PyTorch
 ## Build and Run
 
 Build the extension:
-pip install .
+pip setup.py install
 
 Run correctness check and benchmark:
 python test.py
